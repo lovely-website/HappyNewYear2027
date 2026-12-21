@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy New Year 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;900&family=Playfair+Display:ital,wght@1,500&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div id="app">
+  <div class="hang" id="hang"></div>
+  <section class="scr on" id="s0">
+    <div class="card sn"><div class="dash"></div>
+      <div class="yr">· 2027 ·</div>
+      <div id="hrt"></div>
+      <div class="hny">happy new year</div>
+      <div class="sub">كل الي بينا السنه دي هنا</div>
+      <div class="in sn" id="pw"><input id="pass" type="text" inputmode="numeric" placeholder="Password" autocomplete="off"></div>
+      <button class="btn" id="unlock">🔓 Unlock</button>
+    </div>
+  </section>
+  <section class="scr" id="s1">
+    <div class="paper sn" id="paper"><h2>my fav person</h2><p id="lt"></p></div>
+    <button class="next" id="nx1">next ›</button>
+  </section>
+  <section class="scr" id="sf">
+    <div class="frame sn"><img id="fimg" alt=""></div>
+    <div class="box"><div class="orns st" id="orst"></div><div class="gift"></div></div>
+    <button class="next on" id="nxf">next ›</button>
+  </section>
+  <section class="scr" id="s2">
+    <div class="ttl">زيني شجرتنا</div>
+    <div class="tsub">كل زينه فيهم جواها يوم بينا مش هنساه</div>
+    <div class="tree" id="tree"></div>
+    <div class="box"><div class="orns" id="orns"></div><div class="gift"></div></div>
+    <div class="hint" id="hint">دوسي على كل صورة عشان تعلقيها على الشجرة</div>
+    <button class="next" id="nx2">next ›</button>
+  </section>
+  <section class="scr page" id="s3" style="padding:40px 0 110px;display:none"></section>
+</div>
+<button id="mus" aria-label="music"><s></s><s></s><s></s></button>
+<input type="file" id="file" accept="image/*" hidden>
+<script src="script.js"></script>
+</body>
+</html>
